@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "KonyvtarAsztali": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    },
+    "KonyvtarWPF": {
+      "commandName": "Project"
+    }
+  }
+}
